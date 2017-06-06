@@ -1,4 +1,4 @@
-####General Tab
+#### General Tab
 * Addon Theme: Specified the background fanart and icons used for each menu item. **Note, the "SALTS Themepak" must be installed in order for any themes to work.
 * Mute Notifications: When enabled, this will prevent all SALTS notifications from making a "bing" sound when presented.
 * Calendar Start Day: This setting specifies the default start day, relative to today, that all Calendar views will begin on. For example, -1 means yesterday, 0 means today, and 1 means tomorrow.
@@ -28,11 +28,11 @@
 * Show an indicator on Unaired Episodes: If enabled, future episodes will show up in orange.
 * Show episodes with unknown air date: If enabled, then SALTS will show episodes that have no air date listed on trakt. 
 
-####User Interface Tab
+#### User Interface Tab
 * Show XXX: When enabled, the menu item of that name will be shown in both the Movies and TV section.
 * Default Movies/TV Shows/Seasons/Episodes View: This is the default View ID SALTS will use when showing content of that specified type. Note, these values can be set from the Settings->Set Default Views as well without knowing the View ID for you skin.
 
-####Trakt.tv Tab
+#### Trakt.tv Tab
 * How do I authorize SALTS to access my trakt.tv account?: This setting can be selected to perform the trakt.tv PIN authorization for SALTS. Once a user has authorized SALTS to access their trakt.tv account, this setting is replaced by the "Authorized Trakt User" setting below.
 * Authorized Trakt User: This settings can be selected to perform a trakt.tv re-authorization for SALTS. Otherwise, the trakt.tv userid and username SALTS is currently configured for is shown.
 * Use HTTPS: When enabled, SALTS will use HTTPS for all trakt API calls.
@@ -44,7 +44,7 @@
 * Include People: When enabled, The director, editor and cast are retrieved for each Movie, TV show, or Episode being presented. Getting this information requires a separate trakt API call for each item in the list. As a result, this can drastically increase the time required to show a list. To mitigate this, the "people" information is cached for 30 days at a time.
 * Minimium Image Size: Trakt.tv returns [multiple image sizes](http://docs.trakt.apiary.io/#introduction/images) for most assets. On smaller screens, large HD images are a waste of bandwidth and storage. SALTS will use the smallest image provided by trakt for an asset that is the same size or bigger than the value of this setting.
 
-####Library Integration
+#### Library Integration
 * TV Show Folder: This is the folder that TV Show folder and strm files will be added to when a subscription update runs.
 * Movie Folder: This is the folder that Movie folder and strm files will be added to when a subscription update runs.
 * Automatically Update Subscriptions: When enabled, subscription updates will run on the Interval specified in the next setting. My Subscriptions can be checked for when the next subscription update is scheduled. Note that sometimes Kodi will need to be restarted to recognize that subscription updates have been enabled.
@@ -61,7 +61,7 @@
 * Prune Ended Shows?: When enabled, shows that have a CANCELLED or ENDED status will automatically be removed from the subscription list on the next subscription update after the strm files for the show have been created. The purpose of this setting is to prevent shows from being continually checked when no further episodes will appear.
 * Create tvshow/movie nfo file for?: Sometimes TV Show and Movie folders and strm files must be modified when being created because they contain characters that can not be included in a folder or file name. When this happens, Kodi will frequently not be able to properly scan these files into the library automatically. This option will create an nfo file that Kodi can use to properly scan the strm file into the library. When this setting is set to "None", nfo files are never created; when set to "All" they are always created; When set to "Won't scrape" the nfo files are only created if the folder or strm filename have been modified.
 
-####Source Management
+#### Source Management
 * Auto-Play Sources: When this setting is enabled, SALTS will walk through the source results from top to bottom and play the first working source. Note, auto-play will not work 100% of the time. It is possible that a source will exist, but fail to start when passed back to Kodi. In this case, auto-play will fail. When this happens, "Select Source" in the context menu can be used to select a source manually.
 * Source Selection Method: When "Dialog" is chosen for this setting, source results are presented in a pop-up dialog menu. When "Directory" mode is chosen for this setting, source results are presented in a directory. **Note that "Directory" mode only works from within the addon because Kodi does not allow addons to create directories in the video library.**
 * Show Custom Progress Dialog from Library: SALTS uses custom progress dialog windows during the "Get Sources" process to provide the user with more detailed feedback. These custom dialogs can freeze/hard crash Kodi when used from the library on some systems. If you are experiencing hard freezes when playing from the library, disable this option.
@@ -82,10 +82,10 @@
 * Automatically disable ineffective scrapers: This setting may have one of 3 values: Off, Prompt, and On. When set to "On" scrapers are automatically disabled if their Failure Level (FL) value exceeds the "Consecutive Failure Level Limit" value. When set to "Prompt" the user is asked if they would like to disable any scrapers that have exceeded the FL threshold. When set to "Off" all FL checking is disabled.
 * Consecutive Failure Level Limit: This is the value that is used by SALTS to determine if a scraper is considered ineffective. When a scraper's FL value (as shown in "Scraper Sort Order") exceeds this value, the scraper will be considered ineffective.
 
-####Source Sorting
+#### Source Sorting
 
-####Scrapers 1-X
+#### Scrapers 1-X
 
-####Subtitles
+#### Subtitles
 
-####Database
+#### Database
