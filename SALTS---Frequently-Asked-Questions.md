@@ -1,4 +1,4 @@
-###What is SALTS?
+### What is SALTS?
 _Basic Concept_  
 The idea behind the addon is to remove the dependency on a single site for sources of playable (hoster) links for TV Show episodes and Movies.
 
